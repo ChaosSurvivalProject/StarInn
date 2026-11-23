@@ -1,5 +1,10 @@
 # 星穹旅驿 · 新手引导插件（StarInn）
 
+<p align="center">
+  <img src="assets/images/banner.png" alt="StarInn 宣传图" width="820">
+</p>
+
+
 > English documentation: [README_EN.md](README_EN.md)
 
 单插件融合版新手引导：Java 玩家（BossBar 逐字台词）与基岩玩家（Geyser 接入，ActionBar +
@@ -20,6 +25,13 @@
   **绝不影响服务器其他部分、绝不导致插件启动失败、绝不卡住玩家**。
 
 ---
+
+## 效果预览
+
+<p align="center">
+  <img src="assets/images/demo.png" alt="StarInn 演示图" width="720">
+</p>
+
 
 ## 一、安装
 
